@@ -2,7 +2,7 @@
 Contributors: mgibbs189
 Tags: log, wp_http, requests, update checks, api
 Requires at least: 5.0
-Tested up to: 6.8
+Tested up to: 7.2
 Stable tag: trunk
 License: GPLv2
 
