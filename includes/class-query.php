@@ -60,7 +60,6 @@ class LHR_Query
             $row['runtime'] = round( floatval( $row['runtime'] ), 4 );
             // Return timestamp for client-side formatting
             $row['date_timestamp'] = strtotime( $row['date_added'] . ' UTC' );
-            $row['url'] = esc_url( $row['url'] );
             $output[] = $row;
         }
 
