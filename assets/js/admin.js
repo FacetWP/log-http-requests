@@ -57,14 +57,16 @@
                 60: 'minute',
                 1: 'second'
             };
-            
+
+            var matchedUnit = 1;
             for (var unit in tokens) {
-                if (diff < unit) continue;
-                var numberOfUnits = Math.floor(diff / unit);
-                return numberOfUnits + ' ' + tokens[unit] + (numberOfUnits > 1 ? 's' : '');
+              var unitSeconds = parseInt(unit);
+              if (diff < unitSeconds) continue;
+              if (unitSeconds > matchedUnit) matchedUnit = unitSeconds;
             }
-            
-            return '1 second';
+
+            var numberOfUnits = Math.floor(diff / matchedUnit);
+            return numberOfUnits + ' ' + tokens[matchedUnit] + (numberOfUnits > 1 ? 's' : '');
         }
 
         // Clear
